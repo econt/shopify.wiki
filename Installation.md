@@ -45,9 +45,9 @@
 ### **Начини на доставка**
 След като интеграцията е верифицирана, върнете се на началната страница, на която се отразява статуса на акаунта и можете да изберете опция за доставка - само една или и двете. От следващите инструкции можете да добавите Econt Form и/или Carrier Service:
 
-[Econt Form инструкции](https://github.com/smarch-co/econt-shopify-docs/wiki/Econt-Form-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
+[Econt Form инструкции](https://github.com/econt/shopify/wiki/Econt-Form-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
 
-[Carrier Service инструкции](https://github.com/smarch-co/econt-shopify-docs/wiki/Carrier-Service-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
+[Carrier Service инструкции](https://github.com/econt/shopify/wiki/Carrier-Service-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
 
 <img alt="image9" src="https://github.com/user-attachments/assets/f3295330-00be-48f6-84e6-0e0d0305bcb0" />
 
