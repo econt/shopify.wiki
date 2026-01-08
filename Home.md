@@ -50,7 +50,7 @@
 
 **Преди да се свържете с нас:**
 
-1.  Проверете дали вашият проблем не е вече дискутиран в [**GitHub Issues**](https://github.com/smarch-co/econt-shopify-app/issues).
+1.  Проверете дали вашият проблем не е вече дискутиран в [**GitHub Issues**](https://github.com/econt/shopify/issues).
 2.  Подгответе максимално много информация за казуса си.
 
 **Официална поддръжка от Еконт:**
@@ -60,13 +60,13 @@
 
 **Поддръжка от общността:**
 
-  - 🐛 **Докладвайте проблем в GitHub:** [Create a new Issue](https://github.com/smarch-co/econt-shopify-app/issues/new)
+  - 🐛 **Докладвайте проблем в GitHub:** [Create a new Issue](https://github.com/econt/shopify/issues/new)
 
 -----
 
 **🌟 Харесва ли ви плъгинът?**
 
-**Дайте ни ⭐ в [GitHub](https://github.com/smarch-co/econt-shopify-docs) и помогнете на други търговци да ни открият\!**
+**Дайте ни ⭐ в [GitHub](https://github.com/econt/shopify) и помогнете на други търговци да ни открият\!**
 
 -----
 
