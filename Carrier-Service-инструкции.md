@@ -37,7 +37,7 @@
 4.  Под него изберете **Econt Shipping Rate Provider**
 5.  Натиснете бутона **Done**
 
-<img alt="Screenshot 2025-10-10 at 20 53 31" src="https://github.com/user-attachments/assets/51360ff6-adca-4fe7-982b-b69a7e056392" />
+<img alt="carrier-service-5-1" src="https://github.com/user-attachments/assets/d9f3ec78-7d6f-485d-a232-dc637ed5bcb1" />
 
 След това ще видите, че shipping rate-а е добавен:
 
@@ -73,4 +73,4 @@
     - Телефонен номер (задължителен)
       
 След като въведете адрес, в секцията Shipping method (Метод на доставка) трябва да видите автоматично заредени опции от Econt
-<img alt="image6" src="https://github.com/user-attachments/assets/01bc63d9-d957-4b1f-8587-d56b1620bf00" />
+<img alt="carrier-service-8" src="https://github.com/user-attachments/assets/0657d8a5-de00-4dce-8cda-2ccaedfddb12" />
