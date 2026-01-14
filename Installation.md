@@ -50,7 +50,7 @@
 
 [Carrier Service инструкции](https://github.com/econt/shopify/wiki/Carrier-Service-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D0%B8)
 
-<img width="1270" height="1010" alt="install-6" src="https://github.com/user-attachments/assets/1cd0217c-2548-4aa0-9767-e54be293d456" />
+<img alt="install-6" src="https://github.com/user-attachments/assets/1cd0217c-2548-4aa0-9767-e54be293d456" />
 
 
 
