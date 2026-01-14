@@ -9,7 +9,7 @@
 1.  Отворете **Shopify App Store** и потърсете приложението **“Deliver with Econt”**.
 2.  Натиснете бутона **Install App**, за да го добавите към вашия магазин.
 
-<img width="2388" height="1602" alt="install-1" src="https://github.com/user-attachments/assets/f1bce303-0443-4b69-aeaa-0e578542cf48" />
+<img alt="install-1" src="https://github.com/user-attachments/assets/f1bce303-0443-4b69-aeaa-0e578542cf48" />
 
 
 ### **Етап 2: Свържете магазина си и вземете ключове от Econt Delivery**
