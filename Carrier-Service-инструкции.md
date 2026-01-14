@@ -37,7 +37,7 @@
 4.  Под него изберете **Econt Shipping Rate Provider**
 5.  Натиснете бутона **Done**
 
-<img alt="carrier-service-5-1" src="https://github.com/user-attachments/assets/d9f3ec78-7d6f-485d-a232-dc637ed5bcb1" />
+<img alt="carrier-service-5-1" src="https://github.com/user-attachments/assets/d94ebb33-4c0c-4dcf-a0b3-695ae527dff6" />
 
 След това ще видите, че shipping rate-а е добавен:
 
