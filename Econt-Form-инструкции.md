@@ -5,7 +5,7 @@
 ### **Стъпка 1: Кликнете върху бутона "Setup Econt Form"**
 От началната страница на приложението, можете да достъпите двете опции за добавяне на доставка в уебсайта ви - изберете "Setup Econt Form".
 
-<img alt="image1" src="https://github.com/user-attachments/assets/fd733f71-be37-43ff-9a66-d50970d43714" />
+<img alt="form-1" src="https://github.com/user-attachments/assets/13d69873-d600-4ced-918a-39fbcfd18e14" />
 
 ### **Стъпка 2: Проверете теглото на продуктите**
 
@@ -32,15 +32,13 @@
 5.  В полето **Econt Store ID** поставете вашия **Идентификатор**, който копирахте от `delivery.econt.com`.
 6.  Натиснете **Save**, за да запазите промените.
 
-<img alt="activate-form" src="https://github.com/user-attachments/assets/59b79efa-ed07-4eb2-80a6-3200570e5854" />
-
+<img alt="form-4-1" src="https://github.com/user-attachments/assets/f3616c74-705f-49c1-a32f-9fdd9ec9957a" />
 
 ### **Стъпка 5: Потвърдете конфигурацията**
 За да потвърдите и активирате Econt Form, върнете се обратно в **Setup Econt Form** и кликнете на бутона "Verify Econt Form Configuration".
 
-<img alt="image2" src="https://github.com/user-attachments/assets/0a60d5c8-cda7-49ce-94f2-f26656c0e183" />
-
-<img alt="image3" src="https://github.com/user-attachments/assets/87c6484a-086b-45b5-820b-3fb249bd046c" />
+<img alt="form-5-1" src="https://github.com/user-attachments/assets/476a2958-edd1-4c75-9de1-2ed8735846f3" />
+<img alt="form-5-2" src="https://github.com/user-attachments/assets/44917e3f-9859-4150-8f1a-b12de505eb5f" />
 
 
 ### **Стъпка 6: Проверете финалните настройки в Econt Delivery**
@@ -65,6 +63,7 @@
     - Населено място (задължително)
 6. Поръчайте от бутона най-отдолу, който ще ви отведе в Checkout и ще видите визуализиран избрания офис или адрес.
 
-<img alt="popup-1" src="https://github.com/user-attachments/assets/6837a574-f14f-402f-bab3-90f141a44800" />
-<img alt="popup-data" src="https://github.com/user-attachments/assets/602f613a-56b7-48a8-93af-07aebaab3094" />
-<img alt="checkout" src="https://github.com/user-attachments/assets/ac05ee80-e5eb-4f05-9736-3e56006253f5" />
+<img alt="form-6-1" src="https://github.com/user-attachments/assets/469ed20c-5626-46ab-9ae8-b1c710c8b29b" />
+<img alt="form-6-2" src="https://github.com/user-attachments/assets/f6da8476-dd2c-4544-8903-711047406c7f" />
+<img alt="form-6-3" src="https://github.com/user-attachments/assets/62aa9714-0c27-4404-b3c7-17b2d6505022" />
+
