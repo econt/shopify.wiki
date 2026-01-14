@@ -3,7 +3,7 @@
 ### **Стъпка 1: Кликнете върху бутона "Setup Carrier Service"**
 От началната страница на приложението, можете да достъпите двете опции за добавяне на доставка в уебсайта ви - изберете "Setup Carrier Service".
 
-<img alt="Screenshot 2025-12-17 at 14 13 18" src="https://github.com/user-attachments/assets/310a8c02-9409-4e4d-9d01-d22827ffa42d" />
+<img width="1271" height="1010" alt="carrier-service-1" src="https://github.com/user-attachments/assets/f2dd9a20-87ce-4e1a-b191-10029e7a5424" />
 
 ### **Стъпка 2: Настройте полето за телефонен номер**
 
@@ -11,7 +11,7 @@
 2.  В секцията **Customer Information**, за полето **Shipping address phone number**, изберете опцията **Required**.
 3.  Запазете промените.
 
-<img alt="image" src="https://github.com/user-attachments/assets/e84189a5-3b31-4c9d-a1eb-836fda66a0fe" />
+<img width="2378" height="1600" alt="carrier-service-2" src="https://github.com/user-attachments/assets/1b275da2-7f12-4b30-b904-824208bedb37" />
 
 ### **Стъпка 3: Активирайте Carrier-Calculated Shipping**
 
@@ -19,17 +19,15 @@
 2.  Активирайте Carrier Accounts
 3.  Ако тази опция не е активна, ще трябва да се свържете с поддръжката на Shopify и да поискате ативацията ѝ за вашия план. Можете да следвате инструкциите от [официалното ръководство на Shopify](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/enabling-shipping-carriers).
 
-<img alt="image10" src="https://github.com/user-attachments/assets/7e329dfd-06ee-44d3-bae9-f8a0f09f2cf1" />
+<img width="2380" height="1602" alt="carrier-service-3" src="https://github.com/user-attachments/assets/23752c6a-d5a6-4e0f-99ae-165adb4784c3" />
 
 ### **Стъпка 4: Създайте Carrier Service**
 
 1.  Върнете се в настройките на приложението **Deliver with Econt**.
 2.  Натиснете бутона **Create Carrier Service**, за да финализирате интеграцията.
 
-<img alt="image2" src="https://github.com/user-attachments/assets/d5354030-b593-4b5f-baa6-71c9f7a89171" />
-
-<img alt="image2" src="https://github.com/user-attachments/assets/63e2b754-72f1-4ac0-90c9-e0810eef44dc" />
-
+<img width="1272" height="1010" alt="carrier-service-4" src="https://github.com/user-attachments/assets/8a3f3455-0230-42e2-a564-2ab8d7402e00" />
+<img width="1271" height="1012" alt="carrier-service-4-1" src="https://github.com/user-attachments/assets/386ea66f-3523-4027-a4cf-c9570da337fd" />
 
 ### **Стъпка 5: Добавете Еконт като Shipping Rate Provider**
 
@@ -43,7 +41,7 @@
 
 След това ще видите, че shipping rate-а е добавен:
 
-<img width="722" height="174" alt="Screenshot 2025-10-10 at 20 53 50" src="https://github.com/user-attachments/assets/d325dbcd-18e3-4856-9390-407917a355b3" />
+<img width="722" height="174" alt="carrier-service-5" src="https://github.com/user-attachments/assets/50967711-6542-4f4a-af87-6a9e66a85aee" />
 
 ### **Стъпка 6: Изберете вида доставка, която да се показва на клиента**
 
@@ -51,8 +49,7 @@
 2. Изберете дали да бъде само до адрес, само до офис или еконтомат или и двете опции заедно.
 3. Запазете промените.
 
-<img alt="image4" src="https://github.com/user-attachments/assets/9fdd0461-967e-42ab-b7ae-bd7b37aaf660" />
-
+<img width="1269" height="1010" alt="carrier-service-6" src="https://github.com/user-attachments/assets/b5f4bd70-6e7d-4a70-845c-154a76eb126e" />
 
 ### **Стъпка 7: Проверете финалните настройки в Econt Delivery**
 
@@ -63,8 +60,7 @@
 3.  **Проверете секция "Плащане" (Payment):** Конфигурирайте методите за плащане, които ще предлагате, като например "Наложен платеж" или "Фиксирана цена" за различните видове доставки.
 
 ### Когато сте готови, ще виждате това на началния си екран:
-<img alt="image5" src="https://github.com/user-attachments/assets/5fb749b1-7de1-4caf-89d1-e1ce7d787370" />
-
+<img width="1270" height="1010" alt="carrier-service-7" src="https://github.com/user-attachments/assets/e922a6e7-7b85-42e9-ab5e-d35bfbe025c6" />
 
 ### 🧾 Проверка на интеграцията – Уверете се, че всичко работи правилно
 
